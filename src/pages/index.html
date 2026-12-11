@@ -27,21 +27,6 @@
         <a class="btn btn--glass" href="#paslaugos"><span class="btn__t" data-t="Mūsų paslaugos"><span>Mūsų paslaugos</span></span><span class="btn__i">{{i:arrow-down}}</span></a>
       </div>
     </div>
-    <aside class="hero__card" data-hero-in style="--i:6" aria-label="Greita užklausa">
-      <h2>Greita užklausa <span>1 min.</span></h2>
-      <form class="mini" data-mini>
-        <div class="mini__route">
-          <label class="mini__f">{{i:navigation-arrow}}<span class="sr">Pakrovimo vieta</span><input type="text" name="from" placeholder="Pakrovimas, pvz., Kaunas" autocomplete="off"></label>
-          <label class="mini__f">{{i:map-pin}}<span class="sr">Iškrovimo vieta</span><input type="text" name="to" placeholder="Iškrovimas, pvz., Lionas" autocomplete="off"></label>
-        </div>
-        <div class="mini__types">
-          <label class="pick"><input type="radio" name="type" value="Tentas" checked><span>{{i:truck}} Tentas</span></label>
-          <label class="pick"><input type="radio" name="type" value="Šaldytuvas"><span>{{i:snowflake}} Šaldytuvas</span></label>
-          <label class="pick"><input type="radio" name="type" value="Konteineris"><span>{{i:shipping-container}} Konteineris</span></label>
-        </div>
-        <button class="btn btn--light btn--block" type="submit"><span class="btn__t" data-t="Tęsti"><span>Tęsti</span></span><span class="btn__i">{{i:arrow-right}}</span></button>
-      </form>
-    </aside>
   </div>
   <div class="hero__foot wrap">
     <a class="cue" href="#skaiciai"><i></i><span>Slinkite žemyn</span></a>
@@ -78,9 +63,6 @@
     <p class="stats__src">Šaltiniai: Registrų centras, „Sodra“, „Regitra“ (2026 m. lapkritis).</p>
   </section>
 
-  <!-- ============ KINETINĖ JUOSTA ============  XStore: Marquee (Scrolling Text). Raidžių plotis ir pasvirimas pagal slinkimo greitį: child temos JS -->
-  <div class="kin" data-kin aria-hidden="true"><div class="kin__track">{{gen:kin}}</div></div>
-
   <!-- ============ APIE ============  Elementor: Text Editor + Image / Video su Motion Effects; žodžių paryškinimas slenkant: child temos JS -->
   <section class="sec wrap" id="apie">
     <div class="about">
@@ -107,26 +89,6 @@
       </div>
     </div>
 
-    <div class="pillars">
-      <article class="pil" data-rv>
-        <span class="pil__n">01</span>
-        <span class="pil__ic">{{i:truck}}</span>
-        <h3 class="h3">Savas autoparkas</h3>
-        <p>Vilkikus ir puspriekabes valdome patys, todėl techniką ir terminus planuojame be tarpininkų.</p>
-      </article>
-      <article class="pil" data-rv style="--d:.1s">
-        <span class="pil__n">02</span>
-        <span class="pil__ic">{{i:wrench}}</span>
-        <h3 class="h3">Transporto priežiūra</h3>
-        <p>Sava komanda organizuoja techninį aptarnavimą ir patikrina kiekvieną vilkiką prieš reisą ir po jo.</p>
-      </article>
-      <article class="pil" data-rv style="--d:.2s">
-        <span class="pil__n">03</span>
-        <span class="pil__ic">{{i:path}}</span>
-        <h3 class="h3">Maršrutų planavimas</h3>
-        <p>Logistikos specialistai planuoja maršrutus ir prižiūri vairuotojų darbo bei poilsio režimą.</p>
-      </article>
-    </div>
   </section>
 
   <!-- ============ PASLAUGOS ============  XStore: Banner / Image Accordion tipo blokas su fono video; išsiplėtimas užvedus: child temos CSS + JS -->
@@ -375,7 +337,5 @@
       </div>
     </div>
   </section>
-
-  {{> cta}}
 
 </div>
